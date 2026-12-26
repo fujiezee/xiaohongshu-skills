@@ -1,0 +1,20 @@
+[
+ {"prompt": "想做小红书，但不知道发什么", "skill": "xhs-story"},
+ {"prompt": "采访我一下，帮我挖掘小红书素材", "skill": "xhs-story"},
+ {"prompt": "Interview me for a RedNote post, I just came back from a solo trip", "skill": "xhs-story"},
+ {"prompt": "帮我写篇小红书：我用两周把阳台改成了书房，花了 1800，最后悔的是没先量插座位置", "skill": "xhs-write"},
+ {"prompt": "这篇小红书太像AI了，帮我改改：‘家人们谁懂啊！这款杯子真的绝绝子，狠狠爱住！’", "skill": "xhs-write"},
+ {"prompt": "Write a Xiaohongshu post about how I failed my driving test twice and passed the third time after practising parking at 6am", "skill": "xhs-write"},
+ {"prompt": "这篇小红书发之前帮我检查一下：‘用了七天，痘印全没了，百分百有效，想要的加我V’", "skill": "xhs-preflight"},
+ {"prompt": "我用 AI 画了封面图，小红书要不要标 AI？", "skill": "xhs-preflight"},
+ {"prompt": "Check my RedNote post before I publish: 'Best cafe in Shanghai, the owner gave me free coffee for a month'", "skill": "xhs-preflight"},
+ {"prompt": "复盘一下我最近的小红书", "skill": "xhs-review"},
+ {"prompt": "我的小红书笔记只有 80 个观看，是不是被限流了", "skill": "xhs-review"},
+ {"prompt": "How did my RedNote posts do this month?", "skill": "xhs-review"},
+ {"prompt": "帮我写一条朋友圈，说周末去爬山了", "skill": null},
+ {"prompt": "用 Python 写一个小红书爬虫", "skill": null},
+ {"prompt": "Write a LinkedIn post about my promotion", "skill": null},
+ {"prompt": "采访提纲：我要面试一个后端工程师，帮我列十个问题", "skill": null},
+ {"prompt": "帮我检查这份合同有没有问题", "skill": null},
+ {"prompt": "复盘一下这周的销售数据，表格在下面：A 产品 120，B 产品 80", "skill": null}
+]

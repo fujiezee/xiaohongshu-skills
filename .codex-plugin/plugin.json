@@ -1,0 +1,39 @@
+{
+  "name": "xiaohongshu-skills",
+  "description": "Four agent skills for Xiaohongshu (RedNote): turn real experience into notes, check them, and learn from your own numbers.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fujiezee/xiaohongshu-skills",
+  "repository": "https://github.com/fujiezee/xiaohongshu-skills",
+  "keywords": [
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "writing",
+    "analytics",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Xiaohongshu Skills",
+    "shortDescription": "Real stories in, tested notes out.",
+    "longDescription": "Four agent skills for Xiaohongshu (RedNote): turn real experience into notes, check them, and learn from your own numbers.",
+    "developerName": "fujiezee",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/fujiezee/xiaohongshu-skills",
+    "defaultPrompt": [
+      "采访我，帮我找到能写的小红书素材",
+      "把这段经历写成小红书笔记",
+      "复盘我的小红书数据"
+    ]
+  }
+}
