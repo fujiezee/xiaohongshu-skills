@@ -16,16 +16,20 @@ Read `references/ground-rules.md`, `references/writing.md`, and
    does not have, do not write it. Say so in one sentence and offer a note they
    can stand behind.
 2. **Is it enough?** You need one specific event or finding, and at least two
-   details from the user. If there is less, do not pad it into a note: say what
-   is missing and ask one or two questions, as `xhs-story` does.
+   details from the user. If there is less, write no note at all: no short
+   version, and no general-knowledge article in its place, even if they say to
+   make it up. Say what is missing and ask one or two questions, as `xhs-story`
+   does.
 3. **Save the material** if it is not saved yet: `xhsloop.py story-save <file> --topic "..."`,
    with their words unchanged.
 4. **Draft** one version. Apply `supported` rules unless they hurt this note, and
    at most one `testing` rule. For a title request, give 3 that take different
    angles.
-5. **Trace it.** Read the draft line by line. For every fact, find the user's
+5. **Trace it.** Read the draft line by line, title and cover text included. For every fact, find the user's
    words. Delete or mark as a gap whatever has none, including small ones: the
-   weather, a friend's reaction, how something tasted, how long it took.
+   weather, a friend's reaction, how something tasted, how long it took. Do not
+   widen their words either: "we" is not "the whole family", "a few" is not
+   "many".
 6. **Check** with `xhsloop.py draft-check <file> --story S1`: title on the first
    line of the file, then the body and topics. `numbers_not_in_story` must be
    empty or explained by plain arithmetic.
