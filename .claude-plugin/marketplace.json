@@ -1,0 +1,20 @@
+{
+  "name": "xiaohongshu-skills",
+  "owner": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "metadata": {
+    "description": "Four agent skills for Xiaohongshu (RedNote): turn real experience into notes, check them, and learn from your own numbers."
+  },
+  "plugins": [
+    {
+      "name": "xiaohongshu-skills",
+      "source": "./",
+      "description": "Four agent skills for Xiaohongshu (RedNote): turn real experience into notes, check them, and learn from your own numbers.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
