@@ -88,6 +88,8 @@ is also seen by the AI agent you use.
   post, check the real numbers, and keep what works for your account.
 - [reddit-skills](https://github.com/fujiezee/reddit-skills): check a
   community's rules before you post on Reddit, and learn from what gets removed.
+- [launch-skills](https://github.com/fujiezee/launch-skills): decide whether a
+  product is ready for Show HN or Product Hunt, prepare, and read the result.
 
 ## Development
 
