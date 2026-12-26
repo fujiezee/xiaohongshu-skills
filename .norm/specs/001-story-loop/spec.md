@@ -1,6 +1,6 @@
 # 001: Xiaohongshu skills built on real experience
 
-Status: awaiting confirmation
+Status: confirmed, in progress
 
 ## Goal
 
@@ -120,7 +120,7 @@ One export from the creator platform. Column names and one or two rows are
 enough, with titles and links replaced. Development can start without it;
 acceptance item 9 cannot be completed.
 
-## Defaults to confirm
+## Confirmed defaults
 
 - Repository name `xiaohongshu-skills`, MIT license, no product promotion
 - English README as the main one, with `README.zh-CN.md`

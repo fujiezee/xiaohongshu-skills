@@ -1,0 +1,20 @@
+SYNTHETIC DATA: made-up account, simulated clock
+
+Story     S1  阳台改书房花了1800块，前后两周。最后悔的是没先量插座位置，拉了一根五米的插线板。
+Check     not in the story: 3000 (removed from the draft)
+
+Baseline  16 past notes, median 740 views 6 to 14 days after publishing
+Rule R1   Put the regret in the title (testing)
+
+P1   said 70%     892 vs   740   hit
+P2   said 70%     902 vs   747   hit
+P3   said 70%    1605 vs   750   hit
+P4   said 70%    1780 vs   754   hit
+P5   said 70%    2130 vs   762   hit
+P6   said 70%    2172 vs   769   hit
+P7   said 70%     408 vs   822   miss
+P8   said 70%    1521 vs   769   hit
+
+Review    7 of 8 beat the median; proposal: supported
+Approved  R1 is now in the playbook as supported, and its count starts again
+Accuracy  Brier 0.14 (0.25 is what guessing 50% scores; lower is better)
