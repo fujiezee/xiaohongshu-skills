@@ -1,0 +1,14 @@
+.worktree/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+
+# User data: never commit
+xhs-data/
+
+# Norm gate results
+.norm/specs/*/verify-gate.json
+.norm/specs/*/pr-gate.json
