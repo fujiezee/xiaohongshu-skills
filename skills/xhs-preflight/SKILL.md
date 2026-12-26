@@ -22,11 +22,12 @@ Read `references/ground-rules.md` and `references/platform-rules.md`.
    | `interest` | The note is paid, gifted, or about their own product, and does not say so |
    | `label` | AI wrote or changed the text in substance, or made an image, and no label is planned |
 
-3. **Run the tool last:** `xhsloop.py draft-check <file> [--story S1]`. If there
-   is a story, put each factual sentence's source on its own line and run
-   `quote-check S1 <file>` in the same step. Your next message after the tool
-   returns is the complete answer below, not a status update.
-4. **Answer** in the user's language:
+3. **Check facts against a saved story, only if there is one** in this
+   conversation or the user names it: run `xhsloop.py draft-check <file> --story S1`
+   and `xhsloop.py quote-check S1 <file>`, with each factual sentence's source on
+   its own line. Without a saved story, run no tool, not even `where`: you can see
+   links, phone numbers, gaps, and an overlong title yourself.
+4. **Answer** in the user's language, in one message that starts with the result:
    - first line: how many problems, or "没发现问题"
    - each problem: the exact words quoted, why, and a replacement that keeps the
      meaning
