@@ -79,6 +79,7 @@ npx skills add fujiezee/xiaohongshu-skills --skill xhs-write
 - [x-skills](https://github.com/fujiezee/x-skills)：发 X（Twitter）前先预测，再看真实数据，留下对你账号有效的做法。
 - [reddit-skills](https://github.com/fujiezee/reddit-skills)：在 Reddit 发帖前先查版规，并从被删的帖子里学经验。
 - [launch-skills](https://github.com/fujiezee/launch-skills)：判断产品适不适合在 Show HN 或 Product Hunt 首发，帮你做准备，再如实看结果。
+- [interview-skills](https://github.com/fujiezee/interview-skills)：规划用户访谈，逐字核对原话，按人数统计大家真正做过什么。
 
 ## 开发
 
